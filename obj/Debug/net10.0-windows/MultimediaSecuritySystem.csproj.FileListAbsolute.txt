@@ -1,0 +1,14 @@
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\bin\Debug\net10.0-windows\MultimediaSecuritySystem.exe
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\bin\Debug\net10.0-windows\MultimediaSecuritySystem.deps.json
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\bin\Debug\net10.0-windows\MultimediaSecuritySystem.runtimeconfig.json
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\bin\Debug\net10.0-windows\MultimediaSecuritySystem.dll
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\bin\Debug\net10.0-windows\MultimediaSecuritySystem.pdb
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\MultimediaSecuritySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\MultimediaSecuritySystem.AssemblyInfoInputs.cache
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\MultimediaSecuritySystem.AssemblyInfo.cs
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\MultimediaSecuritySystem.csproj.CoreCompileInputs.cache
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\MultimediaSecuritySystem.dll
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\refint\MultimediaSecuritySystem.dll
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\MultimediaSecuritySystem.pdb
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\MultimediaSecuritySystem.genruntimeconfig.cache
+C:\Users\akeayahpunya\Desktop\MultimediaSecuritySystem\obj\Debug\net10.0-windows\ref\MultimediaSecuritySystem.dll
